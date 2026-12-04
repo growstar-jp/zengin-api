@@ -1,0 +1,6 @@
+# atlas が読む、機械で分からないことだけ(growstar-jp/atlas の docs/design.md §4)
+summary = "全銀フォーマットの金融機関・支店コードを JSON API で返す(Go の単一バイナリ)"
+kind = "service"           # service / site / library / tool / agent / docs / infra / poc
+status = "active"       # active / maintenance / dev / archived
+client = ""             # 顧客案件なら atlas.toml の clients のコード
+owner = "y-sugaizumi"
